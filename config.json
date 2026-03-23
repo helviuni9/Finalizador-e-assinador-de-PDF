@@ -1,0 +1,21 @@
+{
+  "libreoffice_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+  "tradutores": {
+    "Valdir": {
+      "pfx_path": "G:/Meu Drive/VALDIR CARLOS PEREIRA FILHO_25584338818 (1).pfx",
+      "pfx_senha": "VCPF2026",
+      "idiomas": [
+        "Inglês",
+        "Espanhol",
+        "Francês"
+      ]
+    },
+    "Walter": {
+      "pfx_path": "G:/Meu Drive/WALTER ANTONIO PETRUZZIELLO_15710610968.pfx",
+      "pfx_senha": "Walter*2026",
+      "idiomas": [
+        "Italiano"
+      ]
+    }
+  }
+}

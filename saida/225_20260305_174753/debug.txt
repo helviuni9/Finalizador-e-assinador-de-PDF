@@ -1,0 +1,4 @@
+layout_arq=C:\Users\alexv\Downloads\Automatizador de finalizacao SP _v3_final\tradutor_app_v3\layouts\digital\Português_para_Italiano.docx
+layout_exists=True
+numero=11
+num_livro='xxx12'

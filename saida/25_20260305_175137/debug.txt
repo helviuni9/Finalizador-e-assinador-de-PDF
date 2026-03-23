@@ -1,0 +1,10 @@
+layout_arq=C:\Users\alexv\Downloads\Automatizador de finalizacao SP _v3_final\tradutor_app_v3\layouts\digital\Português_para_Inglês.docx
+layout_exists=True
+numero=601
+num_livro='02'
+HEADER-P antes: 'Nº da tradução/versão: I- [colocar aqui numeração sequencial] /26\t\tLivro nº [Liv'
+HEADER-P depois: 'Nº da tradução/versão: I- 000601 /26\t\tLivro nº 02\t\t\t\t\tfls. 1' | subs=True,False,True,True
+HEADER-P antes: 'Nº da tradução/versão: I- [colocar aqui numeração sequencial] /26\t\tLivro nº [Liv'
+HEADER-P depois: 'Nº da tradução/versão: I- 000601 /26\t\tLivro nº 02\t\t\t\t\tfls. 1' | subs=True,False,True,True
+HEADER-P antes: 'Nº da tradução/versão: I- [colocar aqui numeração sequencial] /26\t\tLivro nº [Liv'
+HEADER-P depois: 'Nº da tradução/versão: I- 000601 /26\t\tLivro nº 02\t\t\t\t\tfls. 2' | subs=True,False,True,True
